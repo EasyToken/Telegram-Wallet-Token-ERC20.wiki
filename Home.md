@@ -20,6 +20,6 @@
 
 ## Screens
 
-![Screen Start](https://www.dropbox.com/s/bechm6qkkp25spv/Screenshot_20180124-150436.png?dl=0)
+![Screen Start](https://www.dropbox.com/s/bechm6qkkp25spv/Screenshot_20180124-150436.png)
 
 
