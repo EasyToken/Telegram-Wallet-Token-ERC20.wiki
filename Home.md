@@ -14,7 +14,7 @@
 
 `"DirWalletKey":"**Dir Wallet**",`
 
-`"FileNameKey":"**Filename (Json Format)**"`
+`"PasswordWallet":"**Password Wallet**"`
 
 `}`
 
