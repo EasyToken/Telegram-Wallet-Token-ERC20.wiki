@@ -1,5 +1,7 @@
 # For Telegram Wallet Token
 
+!!! Moving on from NetBeans IDE to IntelliJ IDE !!!
+
 ## Config
 
 `{`
