@@ -3,15 +3,16 @@
 !!! Moving on from NetBeans IDE to IntelliJ IDE !!!
 
 ## Config
-
-{"settings":
+{
+  "settings":
   {
-  "bot":
+
+    "bot":
     {
-        "username": "**Name Bot**",
-        "token": "**Token Bot**"
+      "username": "**Name Bot**",
+      "token": "**Token Bot**"
     },
-  "proxy":
+    "proxy":
     {
       "active": true,
       "address": "** IP ADDRESS PROXY **",
