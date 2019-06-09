@@ -4,21 +4,33 @@
 
 ## Config
 
-`{`
+{"settings":
+  {
+  "bot":
+    {
+        "username": "**Name Bot**",
+        "token": "**Token Bot**"
+    },
+  "proxy":
+    {
+      "active": true,
+      "address": "** IP ADDRESS PROXY **",
+      "port": ** PROXY PORT **,
+      "type": "** TYPE PROXY **"
+    },
+    "wallet":
+    {
+       "dir":"**Dir Wallet**",
+	"password": "**Password Wallet**"
+    },
+    "node":
+    {
+       "url":"**URL Node**",
+       "tokenaddress":"**Token Address**"
+    }
+  }
+}
 
-`"BotUsername":"**Name Bot**",`
-
-`"BotToken":"**Token Bot**",`
-
-`"Url":"**URL Node**",`
-
-`"TokenAddress":"**Token Address**",`
-
-`"DirWalletKey":"**Dir Wallet**",`
-
-`"PasswordWallet":"**Password Wallet**"`
-
-`}`
 
 
 
