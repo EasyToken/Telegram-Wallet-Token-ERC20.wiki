@@ -46,6 +46,7 @@ Download [script](https://github.com/EasyToken/scripts/blob/master/telegramwalle
 
 Command for start build:
 <pre class="EnlighterJSRAW" data-enlighter-language="shell">
+wget https://raw.githubusercontent.com/EasyToken/scripts/master/telegramwallet/build.sh
 bash build.sh /directory
 </pre>
 ***
