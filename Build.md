@@ -41,11 +41,11 @@ To run the bot, enter the following command:
 <pre class="EnlighterJSRAW" data-enlighter-language="shell">java -jar /opt/telegramwallet/telegramwallet.jar</pre>
 
 ***
-
+## Script for auto build bot
 You can also download [script](https://github.com/EasyToken/scripts/blob/master/telegramwallet/build.sh) for build Bot
 
 Command for start build:
 <pre class="EnlighterJSRAW" data-enlighter-language="shell">
 bash build.sh /directory
 </pre>
- 
+***
