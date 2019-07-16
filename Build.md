@@ -39,3 +39,5 @@ cp /opt/telegramwallet/tmp/build/libs/telegramwallet-1.0.jar /opt/telegramwallet
 rm -r /opt/telegramwallet/tmp</pre>
 To run the bot, enter the following command:
 <pre class="EnlighterJSRAW" data-enlighter-language="shell">java -jar /opt/telegramwallet/telegramwallet.jar</pre>
+
+[Script for build Bot](https://github.com/EasyToken/scripts/blob/master/telegramwallet/build.sh)
