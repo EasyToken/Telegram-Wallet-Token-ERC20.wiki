@@ -3,7 +3,7 @@ Installation was carried out on Ubuntu 18.04 + RAM 512
 Updatable packages and installed distributions:
 <pre class="EnlighterJSRAW" data-enlighter-language="shell">apt update &amp;&amp; apt dist-upgrade</pre>
 Java installation:
-<pre class="EnlighterJSRAW" data-enlighter-language="shell">apt install -y openjdk-11-jre openjdk-11-jdk &amp;&amp; java -version</pre>
+<pre class="EnlighterJSRAW" data-enlighter-language="shell">apt install -y openjdk-8-jre openjdk-8-jdk &amp;&amp; java -version</pre>
 Create a directory for bot "telegramwallet", in the directory for the bot add a directory for storing keys Ethereum "ethereum/keystore":
 <pre class="EnlighterJSRAW" data-enlighter-language="shell">mkdir -p /opt/telegramwallet/ethereum/keystore</pre>
 In the directory for bot add the Json config file "/opt/telegramwallet/config.json"
